@@ -1,0 +1,21 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Totem_Rings_Rings",
+      "StartDelay": 3,
+      "TotalSpawners": 6000,
+      "MaxConcurrent": 1,
+      "SpawnRate": {
+        "Min": 1,
+        "Max": 1
+      },
+      "LifeSpan": {
+        "Min": 0,
+        "Max": 0
+      },
+      "PositionOffset": {
+        "Y": 0
+      }
+    }
+  ]
+}

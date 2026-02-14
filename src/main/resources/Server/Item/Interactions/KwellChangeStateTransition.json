@@ -1,0 +1,6 @@
+{
+  "Type": "ChangeState",
+  "Changes": {
+    "default": "Trans"
+  }
+}

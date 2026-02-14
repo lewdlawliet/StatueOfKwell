@@ -1,0 +1,79 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "KwellStatueMainMemoriesRecordedIG",
+      "PositionOffset": {
+        "X": 2.5,
+        "Y": 2.45,
+        "Z": 1.5
+      },
+      "RotationOffset": {
+        "Pitch": 90,
+        "Roll": 90
+      },
+      "StartDelay": 1.5
+    },
+    {
+      "SpawnerId": "KwellStatueMainMemoriesRecordedMG",
+      "StartDelay": 1.5,
+      "PositionOffset": {
+        "Z": 2,
+        "X": 0.5,
+        "Y": 0.3
+      },
+      "RotationOffset": {
+        "Roll": -90
+      }
+    },
+    {
+      "SpawnerId": "Memory_Bench_SparksVortex",
+      "StartDelay": 2,
+      "LifeSpan": {
+        "Max": 1.0
+      },
+      "RotationOffset": {
+        "Roll": -90
+      },
+      "PositionOffset": {
+        "X": 0.5,
+        "Y": 0.3,
+        "Z": 1.5
+      }
+    },
+    {
+      "SpawnerId": "KwellStatueMainMemoriesRecorded",
+      "StartDelay": 2.8,
+      "RotationOffset": {
+        "Roll": -90
+      },
+      "PositionOffset": {
+        "X": 0.5,
+        "Y": 0.3,
+        "Z": 1.5
+      }
+    },
+    {
+      "SpawnerId": "KwellStatueMainMemoriesRecordedMF",
+      "StartDelay": 2.6,
+      "TotalSpawners": 3,
+      "SpawnRate": {
+        "Min": 7.0,
+        "Max": 7.0
+      },
+      "WaveDelay": {
+        "Min": 0.0,
+        "Max": 0.0
+      },
+      "MaxConcurrent": 3,
+      "RotationOffset": {
+        "Roll": -90
+      },
+      "PositionOffset": {
+        "X": 0.5,
+        "Z": 1,
+        "Y": 1.2
+      }
+    }
+  ],
+  "IsImportant": true
+}

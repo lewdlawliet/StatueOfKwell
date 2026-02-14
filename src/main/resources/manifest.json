@@ -1,0 +1,23 @@
+{
+    "Group": "LewdLawlietsMods",
+    "Name": "KwellMod",
+    "Version": "0.0.1",
+    "Description": "The Statue of Kwell, Kweebecian Goddess of Water, protecting them.",
+    "Authors": [
+        {
+            "Name": "LewdLawliet",
+            "Url": ""
+        }
+    ],
+    "Website": "",
+    "ServerVersion": "*",
+    "Dependencies": {
+        
+    },
+    "OptionalDependencies": {
+        
+    },
+    "DisabledByDefault": false,
+    "IncludesAssetPack": true,
+    "Main": "lewdlawliet.Kwell.KwellPlugin"
+}

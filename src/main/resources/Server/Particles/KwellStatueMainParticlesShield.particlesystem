@@ -1,0 +1,23 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "KwellStatueMainParticlesShield",
+      "LifeSpan": {
+        "Min": 5,
+        "Max": 5
+      },
+      "WaveDelay": {
+        "Min": 1,
+        "Max": 10
+      },
+      "TotalSpawners": 1,
+      "StartDelay": 4,
+      "SpawnRate": {
+        "Min": 1,
+        "Max": 5
+      }
+    }
+  ],
+  "IsImportant": false,
+  "LifeSpan": 5
+}

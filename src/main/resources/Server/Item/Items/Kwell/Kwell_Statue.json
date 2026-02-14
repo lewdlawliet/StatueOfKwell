@@ -1,0 +1,186 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.KwellStatue.name",
+    "Description": "server.items.KwellStatue.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Kwell_Statue.png",
+  "Categories": [
+    "Blocks.Ores"
+  ],
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "CustomModel": "Items/Kwell_Statue/Kweebec_Kwell_Statue.blockymodel",
+    "CustomModelAnimation": "Items/Kwell_Statue/Animations/StatueDefaultPose.blockyanim",
+    "CustomModelScale": 0.5,
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Kwell_Statue/Textures/Kweebec_Totem_AIO.png",
+        "Weight": 1
+      }
+    ],
+    "Group": "Stone",
+    "Flags": {},
+    "RandomRotation": "None",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "OreCopper",
+        "DropList": {
+          "Container": {
+            "Type": "Droplist",
+            "DroplistId": "Drop_Kwell_Statue",
+            "Weight": 1
+          },
+          "Parent": "Drop_Kwell_Statue"
+        }
+      }
+    },
+    "BlockParticleSetId": "Ore",
+    "Textures": [
+      {
+        "Weight": 1,
+        "All": "BlockTextures/Rock_Stone.png"
+      }
+    ],
+    "ParticleColor": "#515151",
+    "BlockSoundSetId": "Ore",
+    "VariantRotation": "NESW",
+    "FlipType": "Orthogonal",
+    "RotationYawPlacementOffset": "None",
+    "AllowsMultipleUsers": false,
+    "State": {
+      "Definitions": {
+        "On": {
+          "CustomModelAnimation": "Items/Kwell_Statue/Animations/StatueLoopingAnimation.blockyanim",
+          "Looping": false,
+          "DrawType": "Model",
+          "Material": "Solid",
+          "CubeShadingMode": "Flat",
+          "Light": {
+            "Color": "#079",
+            "Radius": 5
+          },
+          "Particles": [
+            {
+              "SystemId": "KwellStatueMainMemoriesRecorded",
+              "PositionOffset": {
+                "Y": -0.5,
+                "Z": -1,
+                "X": -1
+              },
+              "Scale": 2
+            },
+            {
+              "SystemId": "KwellStatueMainParticlesShield",
+              "Scale": 150
+            },
+            {
+              "SystemId": "Totem_Rings_Rings",
+              "Scale": 150,
+              "Color": "#ffffff",
+              "PositionOffset": {
+                "Y": -15
+              }
+            },
+            {
+              "SystemId": "KwellTotemMainPartiiclesMemoriesUnlock",
+              "PositionOffset": {
+                "Y": 2,
+                "Z": 2
+              }
+            }
+          ],
+          "VariantRotation": "NESW",
+          "Opacity": "Transparent",
+          "RequiresAlphaBlending": true,
+          "HitboxType": "Block_4High"
+        },
+        "Off": {
+          "CustomModelAnimation": "Items/Kwell_Statue/Animations/StatueDefaultPose.blockyanim",
+          "Looping": false,
+          "DrawType": "Model",
+          "Material": "Solid",
+          "CubeShadingMode": "Flat",
+          "Opacity": "Transparent",
+          "RequiresAlphaBlending": true,
+          "HitboxType": "Block_4High",
+          "Light": {
+            "Color": "#079",
+            "Radius": 5
+          }
+        },
+        "TransOn": {
+          "CustomModelAnimation": "Items/Kwell_Statue/Animations/StatueActivateAnimation.blockyanim",
+          "DrawType": "Model",
+          "Material": "Solid",
+          "CubeShadingMode": "Flat",
+          "Looping": false,
+          "HitboxType": "Block_4High",
+          "Light": {
+            "Color": "#079",
+            "Radius": 5
+          }
+        },
+        "TransOff": {
+          "CustomModelAnimation": "Items/Kwell_Statue/Animations/StatueDeactivateAnimation.blockyanim",
+          "DrawType": "Model",
+          "Material": "Solid",
+          "CubeShadingMode": "Flat",
+          "Looping": false,
+          "HitboxType": "Block_4High",
+          "Light": {
+            "Color": "#079",
+            "Radius": 5
+          }
+        }
+      }
+    },
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "ChangeState",
+            "Changes": {
+              "On": "Off",
+              "Off": "On",
+              "TransOn": "Off",
+              "TransOff": "Off",
+              "default": "On"
+            }
+          }
+        ]
+      }
+    },
+    "RequiresAlphaBlending": true,
+    "Opacity": "Transparent",
+    "HitboxType": "Block_4High"
+  },
+  "PlayerAnimationsId": "Block",
+  "Tags": {
+    "Type": [
+      "Ore"
+    ],
+    "Family": [
+      "Copper"
+    ]
+  },
+  "MaxStack": 1,
+  "Quality": "Legendary",
+  "ItemLevel": 10,
+  "Scale": 1,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "Texture": "Items/Kwell_Statue/Textures/Kweebec_Totem_AIO.png",
+  "IconProperties": {
+    "Scale": 0.14,
+    "Rotation": [
+      0,
+      320,
+      0
+    ],
+    "Translation": [
+      27,
+      -121
+    ]
+  },
+  "UsePlayerAnimations": false
+}

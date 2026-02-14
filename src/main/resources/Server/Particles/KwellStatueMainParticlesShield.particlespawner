@@ -1,0 +1,115 @@
+{
+  "RenderMode": "Erosion",
+  "EmitOffset": {
+    "X": {
+      "Min": 1.0,
+      "Max": 1.0
+    },
+    "Y": {
+      "Min": 1.0,
+      "Max": 1.0
+    },
+    "Z": {
+      "Min": 1.0,
+      "Max": 1.0
+    }
+  },
+  "ParticleRotationInfluence": "Billboard",
+  "LinearFiltering": true,
+  "MaxConcurrentParticles": 200,
+  "ParticleLifeSpan": {
+    "Min": 5,
+    "Max": 5
+  },
+  "ParticleRotateWithSpawner": false,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "SpawnRate": {
+    "Min": 80,
+    "Max": 150
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.3,
+        "Y": 0.3,
+        "Z": 0.3
+      }
+    }
+  ],
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Ball6.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "RandomFlipU",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0.1,
+            "Max": 0.5
+          },
+          "Y": {
+            "Min": 0.1,
+            "Max": 0.5
+          }
+        },
+        "Color": "#359de8"
+      },
+      "10": {
+        "Opacity": 1,
+        "Color": "#359de8"
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0.5,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 0.5,
+            "Max": 1
+          }
+        },
+        "Color": "#359de8"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.1,
+          "Max": 0.15
+        },
+        "Y": {
+          "Min": 0.1,
+          "Max": 0.1
+        }
+      },
+      "Opacity": 0.05,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      },
+      "Rotation": {
+        "Z": {
+          "Min": 0.0,
+          "Max": 180.0
+        }
+      }
+    },
+    "SoftParticlesFadeFactor": 2,
+    "UseSpriteBlending": true
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.1,
+      "Max": 0.1
+    }
+  },
+  "LightInfluence": 0
+}
